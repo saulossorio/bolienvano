@@ -52,7 +52,7 @@ export default {
   locations: {
     curitiba:  { city: 'Curitiba, Brasil' },
     santaCruz: { city: 'Santa Cruz de la Sierra, Bolivia' },
-    private:   { venue: 'Colección particular' },
+    private:   { venue: 'Colección privada' },
   },
 
   // Home page
