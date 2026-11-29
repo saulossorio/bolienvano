@@ -93,6 +93,10 @@ museum labels. Full reference: `/design-system.html` (internal page) and README,
   design system page.
 - **Watercolors** (`medium: 'watercolor'`) are shown as a whole white sheet with
   `--sheet-shadow`: never cropped, no blend, aligned with the text.
+- **Artwork location:** optional `location` key per work (`src/data/artworks.js`), a place from
+  `locations` in `ui.js` (three languages), shown as the last row of the label (`.place` when
+  it has a venue). Sold works have none.
+  Venue and city only, never a street address.
 - **Exhibition facts:** date, venue and city on one line with thin rules; venue apart from
   city and country (`venue`, `city`, `country` fields).
 - Every page must work at phone width (no sideways scroll) and without JavaScript, except

@@ -36,12 +36,21 @@ export default {
     year: 'Year',
     technique: 'Technique',
     size: 'Size',
+    location: 'Location',
     status: { available: 'Available', ask: 'Price on request', sold: 'Sold' },
     detail: 'detail',
     view: 'view',
     previous: 'Previous work',
     next: 'Next work',
     back: 'All works from',
+  },
+
+  // Where artworks are today, by key (location in src/data/artworks.js):
+  // { city: 'City, Country' }, with venue: 'Name of the place' when it is somewhere specific.
+  // Never a street address.
+  locations: {
+    curitiba:  { city: 'Curitiba, Brazil' },
+    santaCruz: { city: 'Santa Cruz de la Sierra, Bolivia' },
   },
 
   // Home page

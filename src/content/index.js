@@ -47,6 +47,7 @@ for (const [lang, { t: ui, artworkTitles: titles, exhibitionTexts: texts }] of O
   for (const a of artworks) {
     if (!titles[a.slug]) throw new Error(`Missing title for artwork "${a.slug}" in src/content/${lang}/artworks.js`);
     if (!ui.media[a.medium]) throw new Error(`Unknown technique "${a.medium}" for artwork "${a.slug}"`);
+    if (a.location && !ui.locations[a.location]) throw new Error(`Unknown location "${a.location}" for artwork "${a.slug}" in src/content/${lang}/ui.js`);
   }
   for (const e of exhibitions) {
     if (!texts[e.slug]) throw new Error(`Missing texts for exhibition "${e.slug}" in src/content/${lang}/exhibitions.js`);

@@ -25,6 +25,7 @@ const images = await Promise.all(
 );
 const [view, ...details] = images;
 const shownIn = exhibitions.filter((e) => e.works?.includes(artwork.slug));
+const place = artwork.location && t.locations[artwork.location];   // where the work is today
 
 // Previous / next in gallery order
 const index = artworks.findIndex((a) => a.slug === artwork.slug);
@@ -89,6 +90,9 @@ const schema = [artworkSchema(artwork, Astro.site, await shareUrl(view.src, Astr
           {shownIn.map((e) => (
             <div><dt>{t.exhibitions.exhibitedIn}</dt><dd><a href={`${url(`exhibitions/${e.slug}`)}#works`}>{exhibitionTexts[e.slug].title}</a>, {e.date.slice(0, 4)}</dd></div>
           ))}
+          {place && (
+            <div><dt>{t.artwork.location}</dt><dd>{place.venue ? <span class="place"><span>{place.venue}</span><span class="city">{place.city}</span></span> : place.city}</dd></div>
+          )}
         </dl>
         <Availability artwork={artwork} title={title} />
       </div>

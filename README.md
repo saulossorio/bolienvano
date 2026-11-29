@@ -20,7 +20,8 @@ what must be asked, and what never to do.
 
 | What | Where |
 |---|---|
-| Artworks (year, technique, size, price, availability, order) | `src/data/artworks.js` |
+| Artworks (year, technique, size, price, availability, location, order) | `src/data/artworks.js` |
+| Places where artworks are today (venue, city) | `locations` in `src/content/<lang>/ui.js` |
 | Artwork titles | `src/content/<lang>/artworks.js` |
 | Exhibitions (date, photos) | `src/data/exhibitions.js` |
 | Exhibition texts | `src/content/<lang>/exhibitions.js` |
