@@ -46,11 +46,13 @@ export default {
   },
 
   // Where artworks are today, by key (location in src/data/artworks.js):
-  // { city: 'City, Country' }, with venue: 'Name of the place' when it is somewhere specific.
+  // { city: 'City, Country' }, with venue: 'Name of the place' when it is somewhere specific;
+  // sold works: { venue: 'Private collection' } (the usual museum-label wording).
   // Never a street address.
   locations: {
     curitiba:  { city: 'Curitiba, Brazil' },
     santaCruz: { city: 'Santa Cruz de la Sierra, Bolivia' },
+    private:   { venue: 'Private collection' },
   },
 
   // Home page
