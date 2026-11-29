@@ -52,6 +52,7 @@ export default {
   locations: {
     curitiba:  { city: 'Curitiba, Brasil' },
     santaCruz: { city: 'Santa Cruz de la Sierra, Bolívia' },
+    rocaGravato: { venue: 'Fundación Roca Gravato', city: 'Santa Cruz de la Sierra, Bolívia' },
     private:   { venue: 'Coleção privada' },
   },
 

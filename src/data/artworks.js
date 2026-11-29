@@ -30,9 +30,9 @@ export const artworks = [
   { slug: 'crisis',                 year: 2023, medium: 'watercolor', size: '23x23 cm', price: 244, status: 'available', location: 'santaCruz', coa: 'AO-2023-NQBK' },
 
   // 2022
-  { slug: 'tarde-de-domingo', year: 2022, medium: 'ink', size: '100x152 cm', status: 'ask', location: 'santaCruz', coa: 'AO-2022-F8MP' },
+  { slug: 'tarde-de-domingo', year: 2022, medium: 'ink', size: '100x152 cm', price: 770, status: 'available', location: 'rocaGravato', coa: 'AO-2022-F8MP' },
   { slug: 'sal-de-ahi',       year: 2022, medium: 'ink', size: '100x152 cm', status: 'sold', location: 'private', coa: 'AO-2022-82CG' },
-  { slug: 'pausa',            year: 2022, medium: 'ink', size: '100x152 cm', status: 'ask', location: 'santaCruz', coa: 'AO-2022-M6EQ' },
+  { slug: 'pausa',            year: 2022, medium: 'ink', size: '100x152 cm', status: 'sold', location: 'private', coa: 'AO-2022-M6EQ' },
   { slug: 'cayendo',          year: 2022, medium: 'ink', size: '100x152 cm', status: 'ask', location: 'santaCruz', coa: 'AO-2022-2959' },
   { slug: 'rutina',           year: 2022, medium: 'ink', size: '100x152 cm', status: 'ask', location: 'santaCruz', coa: 'AO-2022-4TVE' },
   { slug: 'memento',          year: 2022, medium: 'ink', size: '100x152 cm', status: 'ask', location: 'santaCruz', coa: 'AO-2022-C7SR' },
