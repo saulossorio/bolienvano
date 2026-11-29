@@ -66,7 +66,7 @@ only use `var(--…)`, never raw sizes. Change a token and the whole site follow
 
 | Tokens | Use |
 |---|---|
-| `--wall` `--paper` `--ink` `--prose` `--muted` `--line` `--available` `--accent` `--night` | Colors (`--prose` for long texts, `--accent` only for form errors, `--night` behind the image viewer and videos) |
+| `--wall` `--paper` `--ink` `--prose` `--muted` `--line` `--available` `--sold` `--accent` `--night` | Colors (`--prose` for long texts, `--available`/`--sold` for the green/red availability dots, `--accent` only for form errors, `--night` behind the image viewer and videos) |
 | `--display` `--sans` `--text` | Syne for titles (weight 400), Familjen Grotesk for the interface, Inter for long texts |
 | `--text-xs` … `--text-4xl` | Type scale; the large steps grow with the screen |
 | `--tracking` | Letter spacing of every small uppercase text |

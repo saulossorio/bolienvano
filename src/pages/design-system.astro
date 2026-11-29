@@ -18,6 +18,7 @@ const colors = [
   ['--muted', 'Secondary text, labels'],
   ['--line', 'Separators, field lines, outlines'],
   ['--available', 'Green dot of available works; "verified" note of certificates'],
+  ['--sold', 'Red dot of sold works'],
   ['--accent', 'Form errors only'],
   ['--night', 'Image viewer and video players (same in both modes)'],
 ];
@@ -241,7 +242,7 @@ const examples = ['available', 'ask', 'sold'].map(artwork);
       </ul>
 
       <h3 class="eyebrow sub">Availability · <code>Availability.astro</code></h3>
-      <p class="use">What a visitor can do about a work, on its page. A green dot means available (a red dot means sold in galleries).</p>
+      <p class="use">What a visitor can do about a work, on its page. A green dot means available; a red dot, sold (as in galleries).</p>
       <div class="availability-row">
         {examples.map((a) => <div><Availability artwork={a} title={artworkTitles[a.slug]} /></div>)}
       </div>
